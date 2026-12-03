@@ -5,7 +5,14 @@
 export const site = {
   name: "joeychxn",
   owner: "Joey Chan",
+  /** The home page's title: the browser tab, and the blue link in search results. */
+  title: "Joey Chan · Product, design & engineering",
+  /** Current job, told to search engines alongside the name. */
+  jobTitle: "Chief Product Officer",
+  employer: { name: "deepidv", url: "https://deepidv.com" },
   year: 2026,
+  /** The live address, without a trailing slash. Used by the sitemap, robots.txt and llms.txt. */
+  url: "https://www.joeychxn.com",
   /** Shown in search results. */
   description:
     "Joey Chan is Chief Product Officer at deepidv, leading product development, design and engineering.",

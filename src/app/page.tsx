@@ -10,11 +10,46 @@ import { Services } from "@/components/Services";
 import { WorkList } from "@/components/WorkList";
 import { home } from "@/content/home";
 import { projects } from "@/content/projects";
+import { site } from "@/content/site";
+
+/**
+ * Structured data (JSON-LD) for search engines: says this site belongs to one
+ * person, and that the social profiles listed are the same person.
+ */
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": `${site.url}/#website`,
+      url: site.url,
+      name: site.owner,
+      alternateName: site.name,
+      description: site.description,
+    },
+    {
+      "@type": "Person",
+      "@id": `${site.url}/#person`,
+      name: site.owner,
+      alternateName: site.name,
+      url: site.url,
+      description: site.description,
+      ...(home.about.image ? { image: `${site.url}${home.about.image}` } : {}),
+      jobTitle: site.jobTitle,
+      worksFor: { "@type": "Organization", name: site.employer.name, url: site.employer.url },
+      sameAs: site.socials.map((social) => social.href),
+    },
+  ],
+};
 
 export default function Home() {
   return (
     <ViewTransition enter="page" exit="page" default="none">
       <main>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
+        />
         <section className="hero container">
           <MagneticHeading lines={home.hero.lines} className="display hero__heading" />
           <div className="hero__foot">

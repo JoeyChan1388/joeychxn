@@ -19,7 +19,8 @@ const display = Bricolage_Grotesque({
 });
 
 export const metadata: Metadata = {
-  title: { default: site.name, template: `%s · ${site.name}` },
+  // The name leads every title: it is the strongest signal for a name search.
+  title: { default: site.title, template: `%s · ${site.owner}` },
   description: site.description,
 };
 
