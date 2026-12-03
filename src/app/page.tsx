@@ -1,8 +1,78 @@
+import { ViewTransition } from "react";
+import Link from "next/link";
+import { Magnetic } from "@/components/Magnetic";
+import { MagneticHeading } from "@/components/MagneticHeading";
+import { Media } from "@/components/Media";
+import { ParallaxFrame } from "@/components/ParallaxFrame";
+import { ScrubText } from "@/components/ScrubText";
+import { Services } from "@/components/Services";
+import { Testimonials } from "@/components/Testimonials";
+import { WorkList } from "@/components/WorkList";
+import { home } from "@/content/home";
+import { projects } from "@/content/projects";
+
 export default function Home() {
   return (
-    <main>
-      <h1>Coming soon</h1>
-      <p>This site is under construction.</p>
-    </main>
+    <ViewTransition enter="page" exit="page" default="none">
+      <main>
+        <section className="hero container">
+          <MagneticHeading lines={home.hero.lines} className="display hero__heading" />
+          <div className="hero__foot">
+            <p className="hero__lede">{home.hero.lede}</p>
+            <Magnetic>
+              <Link href="/work" className="button">
+                {home.hero.button}
+              </Link>
+            </Magnetic>
+          </div>
+        </section>
+
+        <section className="about container">
+          <div className="about__text">
+            <p className="eyebrow">About</p>
+            <ScrubText text={home.about.statement} className="statement" />
+            <Link href="/about" className="text-link">
+              {home.about.link} →
+            </Link>
+          </div>
+          <ParallaxFrame className="about__frame">
+            <Media
+              src={home.about.image}
+              alt={home.about.imageAlt}
+              label="Portrait"
+              sizes="(min-width: 992px) 40vw, 100vw"
+            />
+          </ParallaxFrame>
+        </section>
+
+        <section className="section container" aria-labelledby="home-work">
+          <h2 id="home-work" className="section__label">
+            {home.work.label}
+          </h2>
+          <WorkList projects={projects} />
+          <div className="section__cta">
+            <Magnetic>
+              <Link href="/work" className="button">
+                {home.work.button}
+              </Link>
+            </Magnetic>
+          </div>
+        </section>
+
+        <section className="section container" aria-labelledby="home-services">
+          <h2 id="home-services" className="section__label">
+            {home.services.label}
+          </h2>
+          <Services />
+        </section>
+
+        <section className="section container" aria-labelledby="home-quotes">
+          <h2 id="home-quotes" className="section__label">
+            {home.testimonials.label}
+          </h2>
+          <Testimonials />
+        </section>
+      </main>
+    </ViewTransition>
   );
 }
