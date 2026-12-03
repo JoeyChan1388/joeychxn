@@ -17,7 +17,7 @@ export function SmoothScroll() {
     const sync = () => {
       if (!reduced.matches && !lenis) {
         lenis = new Lenis({
-          duration: 1.2,
+          duration: 0.8, // seconds each wheel tick takes to settle; lower = snappier
           smoothWheel: true,
           autoRaf: true,
           anchors: true, // smooth-scroll in-page links such as #contact

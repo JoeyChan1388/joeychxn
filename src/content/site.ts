@@ -6,12 +6,14 @@ export const site = {
   name: "joeychxn",
   owner: "Joey Chan",
   year: 2026,
-  description: "Portfolio of Joey Chan.", // placeholder: shown in search results
-  email: "hello@example.com", // placeholder
+  /** Shown in search results. */
+  description:
+    "Joey Chan is Chief Product Officer at deepidv, leading product development, design and engineering.",
+  email: "joey_chan1388@outlook.com",
   socials: [
-    { label: "GitHub", href: "https://example.com/" }, // placeholder
-    { label: "LinkedIn", href: "https://example.com/" }, // placeholder
-    { label: "X", href: "https://example.com/" }, // placeholder
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/joeychandev" },
+    { label: "GitHub", href: "https://github.com/JoeyChan1388" },
+    { label: "X", href: "https://x.com/JoeyChan59752" },
   ],
   /** Pages listed in the menu and the footer. */
   nav: [

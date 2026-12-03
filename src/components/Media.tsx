@@ -10,15 +10,26 @@ type Props = {
   palette?: [string, string];
   /** Rendered width hint for next/image, e.g. "(min-width: 992px) 40vw, 100vw". */
   sizes?: string;
+  /** Set for an image near the top of the page, so it is not lazy-loaded. */
+  eager?: boolean;
 };
 
 /**
  * Fills its parent with an image, or with a placeholder gradient until one is
  * set in the content files. The parent must be positioned and have a size.
  */
-export function Media({ src, alt, label, palette, sizes = "100vw" }: Props) {
+export function Media({ src, alt, label, palette, sizes = "100vw", eager }: Props) {
   if (src) {
-    return <Image src={src} alt={alt} fill sizes={sizes} className="media__img" />;
+    return (
+      <Image
+        src={src}
+        alt={alt}
+        fill
+        sizes={sizes}
+        loading={eager ? "eager" : undefined}
+        className="media__img"
+      />
+    );
   }
 
   const [from, to] = palette ?? ["#3a3a34", "#d9d6c9"];

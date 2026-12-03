@@ -1,5 +1,7 @@
 /**
- * CONTENT: the /about page. Everything here is placeholder copy.
+ * CONTENT: the /about page.
+ * The facts and timeline are written from the LinkedIn profile.
+ * Still placeholders: the lead and the bio.
  * Lists can be longer or shorter. To drop a whole section, remove it from
  * src/app/about/page.tsx.
  */
@@ -10,14 +12,14 @@ export const about = {
 
   portrait: {
     /** Path under /public, e.g. "/images/portrait.jpg". Without it, a gradient shows. */
-    image: undefined as string | undefined,
-    alt: "Portrait of Joey Chan",
+    image: "/images/joey-mirror.jpg" as string | undefined,
+    alt: "Joey Chan in a black shirt and sunglasses, taking a photo in a round mirror",
   },
 
-  /** Large opening line; it lights up word by word on scroll. */
+  /** Placeholder. Large opening line; it lights up word by word on scroll. */
   lead: "Placeholder lead. One or two sentences that sound like you: where you are from, and what you care about.",
 
-  /** Body paragraphs under the lead. */
+  /** Placeholders. Body paragraphs under the lead; add or remove entries freely. */
   bio: [
     "Placeholder paragraph. The longer story: how you got into this, what you were doing before, and the thread that connects it.",
     "Placeholder paragraph. What you are like to work with, what you believe about the craft, or what you are curious about right now.",
@@ -26,26 +28,41 @@ export const about = {
   facts: {
     label: "At a glance",
     items: [
-      { term: "Based in", detail: "Placeholder city" },
-      { term: "Currently", detail: "Placeholder: what you are working on" },
-      { term: "Background", detail: "Placeholder: school, trade or first career" },
-      { term: "Languages", detail: "Placeholder: English, …" },
+      { term: "Based in", detail: "Greater Toronto Area, Canada" },
+      { term: "Currently", detail: "Chief Product Officer at deepidv" },
+      { term: "Background", detail: "Computer Programming and Analysis, Durham College" },
+      { term: "Languages", detail: "English (Native), Korean (Beginner)" },
     ],
   },
 
   interests: {
     label: "Outside of work",
     /** Scrolls past as a marquee. Short entries work best; five or more fills the row. */
-    items: ["Interest one", "Interest two", "Interest three", "Interest four", "Interest five"],
+    items: ["Badminton", "Skiing", "Golf", "LE SSERAFIM", "Fashion", "Travel", "Raving", "Basketball"],
   },
 
   photos: {
     label: "Off the clock",
-    /** Three frames. `image` is a path under /public; without it, a gradient shows. */
+    /**
+     * Three frames. `image` is a path under /public; without it, a gradient shows.
+     * The middle frame is square.
+     */
     items: [
-      { image: undefined as string | undefined, alt: "Placeholder photo", caption: "Placeholder caption one" },
-      { image: undefined as string | undefined, alt: "Placeholder photo", caption: "Placeholder caption two" },
-      { image: undefined as string | undefined, alt: "Placeholder photo", caption: "Placeholder caption three" },
+      {
+        image: "/images/joey-holiday.jpg" as string | undefined,
+        alt: "Joey Chan in a black coat and sunglasses, holding a coffee in front of Christmas trees",
+        caption: "Coffee run, holiday season",
+      },
+      {
+        image: "/images/cat.jpg" as string | undefined,
+        alt: "A tabby cat asleep on a lap",
+        caption: "The cat, mid-nap",
+      },
+      {
+        image: "/images/joey-conference.jpg" as string | undefined,
+        alt: "Joey Chan in a blue sweater, wearing an NVIDIA GTC lanyard, standing on a street",
+        caption: "NVIDIA GTC 2025, San Jose",
+      },
     ],
   },
 
@@ -53,10 +70,12 @@ export const about = {
     label: "The path so far",
     /** Newest first. */
     items: [
-      { years: "2024 — now", role: "Placeholder role", place: "Placeholder company" },
-      { years: "2021 — 2024", role: "Placeholder role", place: "Placeholder company" },
-      { years: "2019 — 2021", role: "Placeholder role", place: "Placeholder company" },
-      { years: "2015 — 2019", role: "Placeholder degree", place: "Placeholder school" },
+      { years: "2026 — now", role: "Chief Product Officer", place: "deepidv" },
+      { years: "2025 — 2026", role: "Creative Director", place: "deepidv" },
+      { years: "2024 — 2025", role: "Lead UI/UX Developer", place: "deepidv" },
+      { years: "2022 — 2024", role: "Front End Software Engineer", place: "Render Developments" },
+      { years: "2022", role: "Junior Web Developer", place: "Render Developments" },
+      { years: "2019 — 2022", role: "Computer Programming and Analysis", place: "Durham College" },
     ],
   },
 };

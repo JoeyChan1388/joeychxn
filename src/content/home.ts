@@ -1,49 +1,52 @@
 /**
- * CONTENT: the home page. Everything here is placeholder copy.
+ * CONTENT: the home page.
+ * Written from the LinkedIn profile, except the testimonials, which are
+ * still placeholders.
  */
 export const home = {
   hero: {
     /** One entry per line of the big heading. Three short lines work best. */
-    lines: ["Joey Chan", "builds for", "the web."],
-    lede: "Placeholder intro. One line on what you do and who you do it for.",
+    lines: ["Product,", "design &", "engineering."],
+    lede: "Joey Chan. Chief Product Officer at deepidv, based in the Greater Toronto Area.",
     button: "See the work",
   },
 
   about: {
     statement:
-      "Hi, I'm Joey. This is placeholder copy for a short statement about who you are, what you make, and who you make it for.",
+      "Hi, I'm Joey. I'm Chief Product Officer at deepidv, where I lead cross-functional teams across product development, design, and engineering.",
     /** Path under /public, e.g. "/images/portrait.jpg". Without it, a gradient shows. */
-    image: undefined as string | undefined,
-    imageAlt: "Portrait of Joey Chan",
+    image: "/images/joey-portrait.jpg" as string | undefined,
+    imageAlt: "Joey Chan, wearing glasses, holding up a Design Systems conference badge",
     link: "More about me",
   },
 
   work: {
-    label: "Selected work",
+    label: "Recent projects",
     button: "All projects",
   },
 
   services: {
-    label: "What I can help with",
+    label: "What I do",
     /** Exactly three: the layout is built around three panels. */
     items: [
       {
+        title: "Product",
+        body: "I align planning, design and development cycles, so the right work gets done at the right time.",
+      },
+      {
         title: "Design",
-        body: "Placeholder. One or two sentences on the design work you take on and how you approach it.",
+        body: "I came up through UI/UX: Lead UI/UX Developer, then Creative Director at deepidv.",
       },
       {
-        title: "Development",
-        body: "Placeholder. One or two sentences on what you build, and the tools you build it with.",
-      },
-      {
-        title: "…and more",
-        body: "Placeholder. Anything else worth mentioning: strategy, motion, maintenance, consulting.",
+        title: "Engineering",
+        body: "I started in front end engineering, building web applications and 360-degree virtual tours.",
       },
     ],
   },
 
   testimonials: {
     label: "Kind words",
+    /** Placeholders: replace with real quotes, or remove the section from src/app/page.tsx. */
     items: [
       {
         quote: "Placeholder quote one. A sentence or two from someone you worked with goes here.",

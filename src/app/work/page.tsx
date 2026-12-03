@@ -6,7 +6,7 @@ import { projects } from "@/content/projects";
 
 export const metadata: Metadata = {
   title: "Work",
-  description: "Selected work.",
+  description: "Recent projects.",
 };
 
 export default function WorkPage() {
@@ -15,7 +15,7 @@ export default function WorkPage() {
       <main className="main">
         <section className="page-head container">
           <p className="eyebrow">A small look at recent projects</p>
-          <MagneticHeading lines={["Selected work"]} className="display" />
+          <MagneticHeading lines={["Recent projects"]} className="display" />
         </section>
 
         <section className="container work-section" aria-label="Projects">

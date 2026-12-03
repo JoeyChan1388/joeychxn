@@ -861,6 +861,12 @@ html[data-intro="play"] .loader {
   aspect-ratio: 4 / 5;
 }
 
+/* Spare height sits below the frame, so the top of the photo (the head) stays
+   in view. Only 4% is spare above: keep this frame's drift at 3 or less. */
+.bio__portrait .parallax__inner {
+  inset: -4% 0 -24%;
+}
+
 .bio__text .statement {
   margin-top: 0;
 }
@@ -1124,11 +1130,6 @@ html[data-intro="play"] .loader {
     grid-template-columns: 1fr;
   }
 
-  .about__frame,
-  .bio__portrait {
-    aspect-ratio: 4 / 3;
-  }
-
   .facts__row {
     grid-template-columns: 1fr;
     gap: 0.35rem;
@@ -1140,11 +1141,6 @@ html[data-intro="play"] .loader {
 
   .photos__item:nth-child(3n + 2) {
     margin-top: 0;
-  }
-
-  .photos__frame,
-  .photos__item:nth-child(3n + 2) .photos__frame {
-    aspect-ratio: 4 / 3;
   }
 
   .timeline__row {

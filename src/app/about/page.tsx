@@ -26,12 +26,14 @@ export default function AboutPage() {
         </section>
 
         <section className="bio container">
-          <ParallaxFrame className="bio__portrait">
+          {/* A small drift: see .bio__portrait in globals.css. */}
+          <ParallaxFrame className="bio__portrait" amount={3}>
             <Media
               src={about.portrait.image}
               alt={about.portrait.alt}
               label="Portrait"
               sizes="(min-width: 992px) 40vw, 100vw"
+              eager
             />
           </ParallaxFrame>
           <div className="bio__text">
