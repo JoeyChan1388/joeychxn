@@ -43,6 +43,9 @@ export const projects: Project[] = [
     year: "Early 2027",
     summary:
       "JabCheck! is an AI-powered boxing form trainer that provides real-time feedback and analysis to improve boxing technique and catch bad habits.",
+    // The app icon with its name under it, as on an iOS home screen, until
+    // there are screenshots to show.
+    image: "/images/jabcheck-home.png",
     palette: ["#fe3d3d", "#ffa89b"],
   },
   {

@@ -95,11 +95,7 @@ export function MagneticHeading({ lines, as: Tag = "h1", className }: Props) {
   }, []);
 
   return (
-    <Tag
-      ref={ref}
-      className={`magnetic-heading${className ? ` ${className}` : ""}`}
-      aria-label={lines.join(" ")}
-    >
+    <Tag ref={ref} className={`magnetic-heading${className ? ` ${className}` : ""}`}>
       {lines.map((line, l) => (
         <span
           key={l}
@@ -118,6 +114,11 @@ export function MagneticHeading({ lines, as: Tag = "h1", className }: Props) {
           ))}
         </span>
       ))}
+      {/* The readable text, for screen readers and other software. The letters
+          above are split up for the animation, so they are hidden from both.
+          (An aria-label would do this on a heading, but is not allowed on a <p>.)
+          Kept last, so the lines stay first for the :nth-child rules in globals.css. */}
+      <span className="sr-only">{lines.join(" ")}</span>
     </Tag>
   );
 }
