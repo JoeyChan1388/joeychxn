@@ -1,6 +1,6 @@
 /**
  * CONTENT: projects, shown on the home page, /work and /work/[slug].
- * All three entries are placeholders. Add, remove or reorder freely;
+ * Add, remove or reorder freely;
  * the order here is the order on the site.
  */
 export type Project = {
@@ -14,40 +14,48 @@ export type Project = {
   summary: string;
   /** Path under /public, e.g. "/images/alpha.jpg". Without it, a gradient shows. */
   image?: string;
+  /**
+   * Shape of the big frame on the project page, as width / height, e.g. "4 / 3".
+   * Set it to the image's own shape to show the image whole. Default: 16 / 9.
+   */
+  imageRatio?: string;
   /** Two colours for the gradient used until there is an image. */
   palette: [string, string];
 };
 
 export const projects: Project[] = [
   {
-    slug: "alpha",
+    slug: "HandoffRx",
     index: "01",
-    title: "Alpha",
-    kind: "Placeholder project",
-    year: "2026",
+    title: "HandoffRx",
+    kind: "Platform for secure pharmaceutical handoffs",
+    year: "December 2026",
     summary:
-      "Placeholder copy. This is where the story of the project goes: the brief, what was built, and what changed because of it.",
-    palette: ["#ff5b2e", "#ffc24b"],
+      "HandoffRx is a SAAS platform that enables secure handoff of pharmaceuticals between healthcare providers and patients. It streamlines the process, ensuring compliance with regulations and improving patient outcomes.",
+    image: "/images/handoffrx.png",
+    palette: ["#10988a", "#158461"],
   },
   {
-    slug: "bravo",
+    slug: "jabcheck",
     index: "02",
-    title: "Bravo",
-    kind: "Placeholder project",
-    year: "2026",
+    title: "JabCheck!",
+    kind: "AI-Powered Boxing Form Trainer",
+    year: "Early 2027",
     summary:
-      "Placeholder copy. This is where the story of the project goes: the brief, what was built, and what changed because of it.",
-    palette: ["#3d5afe", "#9be7ff"],
+      "JabCheck! is an AI-powered boxing form trainer that provides real-time feedback and analysis to improve boxing technique and catch bad habits.",
+    palette: ["#fe3d3d", "#ffa89b"],
   },
   {
-    slug: "charlie",
+    slug: "deepidv-ios",
     index: "03",
-    title: "Charlie",
-    kind: "Placeholder project",
-    year: "2025",
+    title: "deepidv iOS",
+    kind: "iOS app for the deepidv platform",
+    year: "July 2026",
     summary:
-      "Placeholder copy. This is where the story of the project goes: the brief, what was built, and what changed because of it.",
-    palette: ["#0f9d6b", "#d7ff3e"],
+      "deepidv iOS is a mobile application for the deepidv platform.",
+    image: "/images/deepidv-ios-app-store.jpg",
+    imageRatio: "4 / 3",
+    palette: ["#129dc8", "#2b65b5"],
   },
 ];
 

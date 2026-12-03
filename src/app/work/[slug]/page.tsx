@@ -49,7 +49,10 @@ export default async function ProjectPage({ params }: PageProps<"/work/[slug]">)
             {project.kind} · {project.year}
           </p>
 
-          <div className="project__hero">
+          <div
+            className="project__hero"
+            style={project.imageRatio ? { aspectRatio: project.imageRatio } : undefined}
+          >
             <ProjectVisual project={project} sizes="(min-width: 1280px) 76rem, 100vw" />
           </div>
 
