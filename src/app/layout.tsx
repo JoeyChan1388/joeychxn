@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en">
-      <GoogleTagManager gtmId="GTM-WC4DBSZ3" />
+      <GoogleTagManager gtmId="GTM-57SW5D8H" />
       <body>{children}</body>
     </html>
   );
