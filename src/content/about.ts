@@ -1,7 +1,7 @@
 /**
  * CONTENT: the /about page.
  * The facts and timeline are written from the LinkedIn profile.
- * Still placeholders: the lead and the bio.
+ * The lead and bio are a first draft: check them against real life.
  * Lists can be longer or shorter. To drop a whole section, remove it from
  * src/app/about/page.tsx.
  */
@@ -16,13 +16,13 @@ export const about = {
     alt: "Joey Chan in a black shirt and sunglasses, taking a photo in a round mirror",
   },
 
-  /** Placeholder. Large opening line; it lights up word by word on scroll. */
-  lead: "Placeholder lead. One or two sentences that sound like you: where you are from, and what you care about.",
+  /** Large opening line; it lights up word by word on scroll. */
+  lead: "I'm Joey. Away from a screen I'm usually on a badminton court, a ski hill or a rave, and LE SSERAFIM is almost certainly playing.",
 
-  /** Placeholders. Body paragraphs under the lead; add or remove entries freely. */
+  /** Body paragraphs under the lead; add or remove entries freely. */
   bio: [
-    "Placeholder paragraph. The longer story: how you got into this, what you were doing before, and the thread that connects it.",
-    "Placeholder paragraph. What you are like to work with, what you believe about the craft, or what you are curious about right now.",
+    "I live in the Greater Toronto Area, which means golf and basketball in the summer and skiing once that Ontario Winter shows up. I'm also learning Korean, VERY slowly: I'm still a beginner, so please don't test me.",
+    "I care about clothes more than I probably should, and I travel whenever I get the chance; Been to Seoul twice this year alone.",
   ],
 
   facts: {
@@ -46,12 +46,14 @@ export const about = {
     /**
      * Three frames. `image` is a path under /public; without it, a gradient shows.
      * The middle frame is square.
+     * `whole: true` shows the image edge to edge with no scroll drift: use it
+     * for graphics whose edges matter. The image should then be 4:5.
      */
     items: [
       {
-        image: "/images/joey-holiday.jpg" as string | undefined,
-        alt: "Joey Chan in a black coat and sunglasses, holding a coffee in front of Christmas trees",
-        caption: "Coffee run, holiday season",
+        image: "/images/joey-conference.jpg" as string | undefined,
+        alt: "Joey Chan in a blue sweater, wearing an NVIDIA GTC lanyard, standing on a street",
+        caption: "NVIDIA GTC 2025, San Jose",
       },
       {
         image: "/images/cat.jpg" as string | undefined,
@@ -59,9 +61,10 @@ export const about = {
         caption: "The cat, mid-nap",
       },
       {
-        image: "/images/joey-conference.jpg" as string | undefined,
-        alt: "Joey Chan in a blue sweater, wearing an NVIDIA GTC lanyard, standing on a street",
-        caption: "NVIDIA GTC 2025, San Jose",
+        image: "/images/top-artist.jpg" as string | undefined,
+        alt: "Spotify Wrapped 2026 card: LE SSERAFIM as top artist, top 0.05% of fans",
+        caption: "I have a major addiction, help me",
+        whole: true,
       },
     ],
   },

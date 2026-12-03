@@ -14,6 +14,7 @@ export const site = {
     { label: "LinkedIn", href: "https://www.linkedin.com/in/joeychandev" },
     { label: "GitHub", href: "https://github.com/JoeyChan1388" },
     { label: "X", href: "https://x.com/JoeyChan59752" },
+    { label: "Instagram", href: "https://www.instagram.com/joeychan1388" },
   ],
   /** Pages listed in the menu and the footer. */
   nav: [

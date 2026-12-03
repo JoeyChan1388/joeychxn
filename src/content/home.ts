@@ -1,7 +1,7 @@
 /**
  * CONTENT: the home page.
  * Written from the LinkedIn profile, except the testimonials, which are
- * still placeholders.
+ * still placeholders and hidden for now.
  */
 export const home = {
   hero: {
@@ -46,7 +46,10 @@ export const home = {
 
   testimonials: {
     label: "Kind words",
-    /** Placeholders: replace with real quotes, or remove the section from src/app/page.tsx. */
+    /**
+     * TODO: placeholders. The section is hidden in src/app/page.tsx until there
+     * are real quotes (LinkedIn recommendations) to put here.
+     */
     items: [
       {
         quote: "Placeholder quote one. A sentence or two from someone you worked with goes here.",

@@ -6,7 +6,7 @@ import { Media } from "@/components/Media";
 import { ParallaxFrame } from "@/components/ParallaxFrame";
 import { ScrubText } from "@/components/ScrubText";
 import { Services } from "@/components/Services";
-import { Testimonials } from "@/components/Testimonials";
+// import { Testimonials } from "@/components/Testimonials";
 import { WorkList } from "@/components/WorkList";
 import { home } from "@/content/home";
 import { projects } from "@/content/projects";
@@ -66,12 +66,16 @@ export default function Home() {
           <Services />
         </section>
 
+        {/* TODO: bring the testimonials back once there are LinkedIn recommendations
+            to quote. Put the quotes in src/content/home.ts, then uncomment this
+            section and the Testimonials import at the top of this file.
         <section className="section container" aria-labelledby="home-quotes">
           <h2 id="home-quotes" className="section__label">
             {home.testimonials.label}
           </h2>
           <Testimonials />
         </section>
+        */}
       </main>
     </ViewTransition>
   );

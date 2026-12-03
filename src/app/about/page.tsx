@@ -77,8 +77,8 @@ export default function AboutPage() {
             {about.photos.items.map((photo, i) => (
               <figure key={i} className="photos__item">
                 <ParallaxFrame
-                  className="photos__frame"
-                  amount={PHOTO_DRIFT[i % PHOTO_DRIFT.length]}
+                  className={photo.whole ? "photos__frame photos__frame--whole" : "photos__frame"}
+                  amount={photo.whole ? 0 : PHOTO_DRIFT[i % PHOTO_DRIFT.length]}
                 >
                   <Media
                     src={photo.image}

@@ -977,6 +977,11 @@ html[data-intro="play"] .loader {
   aspect-ratio: 1;
 }
 
+/* No spare height: the image sits edge to edge and does not drift. */
+.photos__frame--whole .parallax__inner {
+  inset: 0;
+}
+
 .photos__caption {
   margin-top: 0.75rem;
   color: var(--dim);
