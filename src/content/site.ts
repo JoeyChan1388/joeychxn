@@ -19,7 +19,7 @@ export const site = {
   email: "joey_chan1388@outlook.com",
   socials: [
     { label: "LinkedIn", href: "https://www.linkedin.com/in/joeychandev" },
-    { label: "GitHub", href: "https://github.com/JoeyChan1388" },
+    { label: "GitHub", href: "https://github.com/JoeyChxn" },
     { label: "X", href: "https://x.com/JoeyChan59752" },
     { label: "Instagram", href: "https://www.instagram.com/joeychan1388" },
   ],
@@ -35,6 +35,11 @@ export const site = {
     src: "/audio/iffy_iffy.mp3",
     /** Shown next to the record while it plays. */
     title: "iffy iffy",
+  },
+  /** The download link in the footer. `href` is a path under /public. */
+  resume: {
+    href: "/documents/Joey_Chan_Resume.pdf",
+    label: "Download resume",
   },
   footer: {
     title: "Let’s build something.",

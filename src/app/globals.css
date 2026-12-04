@@ -1275,7 +1275,8 @@ html[data-intro="play"] .loader {
   margin-top: 2.5rem;
 }
 
-.footer__email {
+.footer__email,
+.footer__resume {
   font-size: 1.125rem;
   text-decoration: underline;
   text-decoration-thickness: 1px;

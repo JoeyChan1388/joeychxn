@@ -20,6 +20,10 @@ export function SiteFooter() {
             <a className="footer__email" href={`mailto:${site.email}`}>
               {site.email}
             </a>
+            {/* `download` saves the file instead of opening it in the browser. */}
+            <a className="footer__resume" href={site.resume.href} download>
+              {site.resume.label} <span aria-hidden="true">↓</span>
+            </a>
           </div>
         </div>
 
