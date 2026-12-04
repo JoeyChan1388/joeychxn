@@ -29,6 +29,13 @@ export const site = {
     { href: "/work", label: "Work" },
     { href: "/about", label: "About" },
   ],
+  /** Background music, played from the pill in the bottom-right corner. */
+  music: {
+    /** Path under /public. */
+    src: "/audio/iffy_iffy.mp3",
+    /** Shown next to the record while it plays. */
+    title: "iffy iffy",
+  },
   footer: {
     title: "Let’s build something.",
     lede: "Have an idea or a project in mind? I’d be glad to hear about it.",

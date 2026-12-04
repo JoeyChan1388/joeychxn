@@ -7,6 +7,7 @@ import { InlineScript } from "@/components/InlineScript";
 import { IntroLoader } from "@/components/IntroLoader";
 import { Magnetic } from "@/components/Magnetic";
 import { MorphMenu } from "@/components/MorphMenu";
+import { MusicPlayer } from "@/components/MusicPlayer";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SmoothScroll } from "@/components/SmoothScroll";
 import { site } from "@/content/site";
@@ -52,6 +53,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <MorphMenu />
         {children}
         <SiteFooter />
+        <MusicPlayer />
       </body>
     </html>
   );
